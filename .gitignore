@@ -1,3 +1,4 @@
+
 # Logs
 logs
 *.log
@@ -16,6 +17,11 @@ dist-ssr
 .nitro
 *.local
 
+# Environment files
+.env
+.env.*
+!.env.example
+
 # Wrangler / Cloudflare
 .wrangler/
 .dev.vars
@@ -29,4 +35,4 @@ dist-ssr
 *.ntvs*
 *.njsproj
 *.sln
-*.sw?
+*.sw?*
