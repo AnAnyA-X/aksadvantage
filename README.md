@@ -1,6 +1,6 @@
 <p align="left">
   <a href="https://aksadvantage.kulalananya2.workers.dev/">
-    <img src="https://img.shields.io/badge/DEMO-LIVE_NOW-brightgreen?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/DEMO-LIVE_NOW-brightgreen?style=for-the-badge" alt="click for Live Demo">
   </a>
 </p>
 
