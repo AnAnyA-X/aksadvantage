@@ -1,9 +1,9 @@
-<p align="center">
+<p align="left">
   <a href="https://aksadvantage.kulalananya2.workers.dev/">
     <img src="https://img.shields.io/badge/DEMO-LIVE_NOW-brightgreen?style=for-the-badge" alt="Live Demo">
   </a>
 </p>
-# AdVantage: Project & Resource Discovery Engine
+## AdVantage: Project & Resource Discovery Engine
 
 AdVantage Creator Hub is a mobile-first responsive web application designed to connect student developers, creators, and learners. It serves as a unified platform for showcasing projects, discovering new tech content, and collaborating on technical video creation.
 
